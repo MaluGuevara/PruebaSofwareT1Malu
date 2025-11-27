@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Crear backend",
+    "descripcion": "Implementación de API REST",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Diseñar UI",
+    "descripcion": "Mockups y prototipos",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+]
